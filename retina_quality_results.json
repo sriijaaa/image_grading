@@ -1,0 +1,73 @@
+{
+    "focus": {
+        "laplacian_variance": 11.859609844936518,
+        "tenengrad_score": 133.422607421875,
+        "fft_energy": 0.6421237092666825,
+        "local_texture": 6.676596988689798,
+        "focus_score": 0.3855319859883631,
+        "is_good": false,
+        "status": "Poor (vessels unclear)"
+    },
+    "illumination": {
+        "mean_intensity": 27.91001418734212,
+        "histogram_spread": 19.429683355913323,
+        "saturated_pct": 30.37129312432956,
+        "illum_uniformity": 0.24540853782271133,
+        "is_good": false,
+        "status": "Underexposed"
+    },
+    "contrast": {
+        "rms_contrast": 19.429683355913323,
+        "michelson": 0.9999999913793104,
+        "local_gain": 0.5809806394035577,
+        "cnr": 13.90001303588547,
+        "is_good": false,
+        "status": "Low contrast"
+    },
+    "fov": {
+        "retina_area_pct": 77.75874597736946,
+        "offset_pct": 0.8097165991902834,
+        "is_good": true,
+        "status": "Good"
+    },
+    "artifacts": {
+        "saturated_pct": 0.0,
+        "dark_pct": 0.538080902453372,
+        "local_variance": 4.22911765213841,
+        "is_good": true,
+        "status": "Clean"
+    },
+    "color": {
+        "R/G_ratio": 1.9364581049934604,
+        "B/G_ratio": 0.6352913519626522,
+        "green_snr": 8.64588791552312,
+        "green_dominance": 0.2799748324079576,
+        "color_uniformity": 0.46030122775617294,
+        "is_good": false,
+        "status": "Color imbalance"
+    },
+    "vessels": {
+        "vessel_mean": 0.0061059911746973216,
+        "vessel_std": 0.03515651220412771,
+        "strong_pct": 10.000346032734697,
+        "is_good": false,
+        "status": "Poor"
+    },
+    "noise": {
+        "noise_est": 1.7867763426663306,
+        "hf_ratio": 0.46619821236246023,
+        "is_good": true,
+        "status": "Low noise"
+    },
+    "summary": {
+        "num_failures": 5,
+        "failed_checks": [
+            "focus",
+            "illumination",
+            "contrast",
+            "color",
+            "vessels"
+        ],
+        "gradeability": "Poor - Not gradeable"
+    }
+}
